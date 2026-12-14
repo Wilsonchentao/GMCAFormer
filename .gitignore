@@ -1,0 +1,44 @@
+# ---- data & results (never commit: dataset licence + size) ----
+data/
+!data/README.md
+results/
+prediction_dumps/
+third_party/MixSTE/
+logs/
+runs/
+*.pt
+*.pth
+*.ckpt
+*.npz
+!experiments/**/README.md
+
+# ---- figures / exports produced locally ----
+figures/out/
+*.pdf
+*.png
+*.svg
+!docs/**/*.png
+
+# ---- environment ----
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.ipynb_checkpoints/
+
+# ---- editor / OS ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ---- archives & scratch ----
+*.zip
+*.tar.gz
+*.log
+tmp/
+scratch/
